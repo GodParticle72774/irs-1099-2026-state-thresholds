@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "US Tax Year 2026 1099-NEC / 1099-K Statutory Ruleset",
+  "type": "object",
+  "required": ["schema_version", "tax_year", "verified_date", "federal_baseline", "jurisdictions"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "tax_year": { "type": "integer", "const": 2026 },
+    "verified_date": { "type": "string", "format": "date" },
+    "statutory_authority": { "type": "string" },
+    "federal_baseline": {
+      "type": "object",
+      "required": ["1099_nec_threshold", "1099_k_threshold_amount", "1099_k_threshold_txns", "efile_aggregate_threshold", "efile_system", "fire_retired", "due_date"],
+      "properties": {
+        "1099_nec_threshold": { "type": "number" },
+        "1099_k_threshold_amount": { "type": "number" },
+        "1099_k_threshold_txns": { "type": "integer" },
+        "efile_aggregate_threshold": { "type": "integer" },
+        "efile_system": { "type": "string" },
+        "fire_retired": { "type": "boolean" },
+        "due_date": { "type": "string" }
+      }
+    },
+    "jurisdictions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "tier", "nec_threshold", "cfsf_participates_nec", "direct_portal_required", "cfsf_sub_2000_dead_zone", "portal_name", "export_format", "due_date"],
+        "properties": {
+          "name": { "type": "string" },
+          "tier": { "type": "integer", "minimum": 1, "maximum": 6 },
+          "nec_threshold": { "type": ["number", "null"] },
+          "k_threshold_amount": { "type": ["number", "null"] },
+          "k_threshold_txns": { "type": ["integer", "null"] },
+          "cfsf_participates_nec": { "type": "boolean" },
+          "direct_portal_required": { "type": "boolean" },
+          "cfsf_sub_2000_dead_zone": { "type": "boolean" },
+          "withholding_forces_direct": { "type": "boolean" },
+          "portal_name": { "type": ["string", "null"] },
+          "export_format": { "type": ["string", "null"] },
+          "due_date": { "type": ["string", "null"] },
+          "advisory": { "type": "string" }
+        }
+      }
+    }
+  }
+}

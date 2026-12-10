@@ -1,0 +1,7 @@
+payee_id,state,nec_amount,k_amount,k_txns,state_tax_withheld
+PAYEE-001,MO,1500.00,0,0,0
+PAYEE-002,MT,950.00,0,0,0
+PAYEE-003,OK,850.00,0,0,0
+PAYEE-004,DC,1200.00,750.00,4,0
+PAYEE-005,MS,1800.00,0,0,0
+PAYEE-006,MO,2400.00,0,0,0
