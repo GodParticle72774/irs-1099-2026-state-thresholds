@@ -32,7 +32,7 @@ Exit codes:
 
 ## Full 51-Jurisdiction Pack, Hosted API & Offline Windows Desktop App
 
-- **Full 51-State Statutory Ruleset JSON + 51-State Test Vectors Pack (`$49` one-time):** All 50 US States + DC (`schema_version 2026.2.0`, verified Dec 10, 2026), JSON Schema, and regression suite -> **[Get the Full 51-State Pack on Polar.sh](https://polar.sh/godparticle)**
+- **Full 51-State Statutory Ruleset JSON + 51-State Test Vectors Pack (`$49` one-time):** All 50 US States + DC (`schema_version 2026.2.0`, verified Dec 10, 2026), JSON Schema, and regression suite -> **[Get the Full 51-State Pack on Polar.sh ($49)](https://buy.polar.sh/polar_cl_gsz9TMlxqXOV3wIUFpUNJKu8BcwPqm9dpYkft0GjCxO)**
 - **Hosted REST / MCP API (51 Jurisdictions, Edge Latency):**
   - Zyla API Hub (`ID 16338`, MCP-ready): https://zylalabs.com/api-marketplace/other/us+tax+2026+form+1099+state+thresholds+api/16338
   - Cloudflare Edge OpenAPI & AEO Discovery: https://rapid-zyla-edge-api.godparticle.workers.dev/llms.txt
