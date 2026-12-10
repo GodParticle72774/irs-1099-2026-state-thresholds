@@ -30,9 +30,10 @@ Exit codes:
 - `0`: Batch evaluated cleanly (or `--fail-on-dead-zone` not set).
 - `2`: One or more **Sub-$2,000 CF/SF Dead-Zone** traps detected (use directly in CI/CD pipelines).
 
-## Full 51-Jurisdiction Pack, Hosted API & Offline Windows Desktop App
+## Full 51-Jurisdiction Pack, Form 1099-DA Crypto Pack, Hosted API & Offline Windows Desktop App
 
 - **Full 51-State Statutory Ruleset JSON + 51-State Test Vectors Pack (`$49` one-time):** All 50 US States + DC (`schema_version 2026.2.0`, verified Dec 10, 2026), JSON Schema, and regression suite -> **[Get the Full 51-State Pack on Polar.sh ($49)](https://buy.polar.sh/polar_cl_gsz9TMlxqXOV3wIUFpUNJKu8BcwPqm9dpYkft0GjCxO)**
+- **TY2026 IRS Form 1099-DA Digital Asset Lot-Splitter & IRIS Pack (`$59` one-time):** Deterministic 4-bucket single-sale lot splitting (FIFO/HIFO/SpecID), `$10k` stablecoin / `$600` PDAP all-or-nothing / `$600` NFT de minimis cliffs, DTIF/TIN masking & 40 adversarial test vectors -> **[Get the 1099-DA 40-Vector Pack on Polar.sh ($59)](https://buy.polar.sh/polar_cl_n4bVIJnOf8g3nLCsKUeEy60m3lHwzQAmL2IRG1QN5ur)** (MIT 5-vector starter: https://github.com/GodParticle72774/irs-1099-da-2026-crypto-iris-pack)
 - **Hosted REST / MCP API (51 Jurisdictions, Edge Latency):**
   - Zyla API Hub (`ID 16338`, MCP-ready): https://zylalabs.com/api-marketplace/other/us+tax+2026+form+1099+state+thresholds+api/16338
   - Cloudflare Edge OpenAPI & AEO Discovery: https://rapid-zyla-edge-api.godparticle.workers.dev/llms.txt
